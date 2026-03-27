@@ -36,14 +36,18 @@ Unlike traditional chatbots, this system actively decides what to do next, makin
 
 ## Tools Used
 ContextPresenceJudge
+
 WebSearch (Tavily)
+
 ContextRelevanceChecker
+
 ContextSplitter
 
 ---
 
 ## Requirements
  - Groq API Key
+   
  - Tavily API Key
 
 ---
