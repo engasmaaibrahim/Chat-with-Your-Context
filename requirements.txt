@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-community
+groq
+tavily-python
+python-dotenv
+pydantic
